@@ -504,6 +504,102 @@
       font-size: 14px;
     }
 
+    .walk-route {
+      margin: 16px 0 18px;
+      padding: 16px;
+      background: var(--mist);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .walk-title {
+      margin-bottom: 10px;
+      font-weight: 700;
+      color: var(--sea);
+      font-size: 15px;
+    }
+
+    .walk-steps {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .walk-steps li {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      align-items: start;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .walk-steps em {
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      color: var(--white);
+      background: var(--sea);
+      border-radius: 50%;
+      font-style: normal;
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    .route-note {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .mini-plan {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 14px 0 18px;
+    }
+
+    .mini-plan-card {
+      padding: 14px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .mini-plan-card b {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--coral);
+    }
+
+    .mini-plan-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .time-plan {
+      display: grid;
+      gap: 8px;
+      margin: 14px 0 16px;
+    }
+
+    .time-row {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .time-row strong {
+      color: var(--sea);
+      font-size: 13px;
+    }
+
     .info-card {
       background: var(--white);
       border: 1px solid var(--line);
@@ -584,6 +680,7 @@
       .day,
       .feature-grid,
       .route-cards,
+      .mini-plan,
       .info-grid {
         display: grid;
         grid-template-columns: 1fr;
@@ -821,7 +918,40 @@
       <div class="route-cards">
         <article class="route-card">
           <h3>9号中午：Seminyak / Petitenget</h3>
-          <p>最推荐路线。上门瑜伽和退房后，吃一顿轻 brunch，再逛2-3家店，13:30左右去 Nusa Dua。</p>
+          <p>最推荐路线。上门瑜伽和退房后，车送到 Sisterfields，从这里开始步行，逛完让司机在 Bali Boat Shed 或 Seminyak Village 附近接你们去 Nusa Dua。</p>
+          <div class="mini-plan">
+            <div class="mini-plan-card">
+              <b>轻松版 90 分钟</b>
+              <span>Sisterfields 吃午餐 → Kim Soo 买伴手礼 → Bali Boat Shed 看衣服 → 上车走。适合不想赶。</span>
+            </div>
+            <div class="mini-plan-card">
+              <b>丰富版 2 小时</b>
+              <span>Sisterfields / Sea Circus 午餐 → Revolver 咖啡 → Kim Soo → Bali Boat Shed → Seminyak Village 上车。</span>
+            </div>
+          </div>
+          <div class="time-plan">
+            <div class="time-row"><strong>11:45</strong><span>从 Taman Estate 出发，车程按 15-25 分钟预留。</span></div>
+            <div class="time-row"><strong>12:05-12:50</strong><span>午餐：Sisterfields 稳妥；想更彩色拍照感，改 Sea Circus。</span></div>
+            <div class="time-row"><strong>12:50-13:05</strong><span>Revolver Espresso：只喝咖啡，不建议久坐。</span></div>
+            <div class="time-row"><strong>13:05-13:25</strong><span>Kim Soo：看香氛、家居、小摆件，最像伴手礼站。</span></div>
+            <div class="time-row"><strong>13:25-13:45</strong><span>Bali Boat Shed / Seminyak Village：买度假衣服或作为上车点。</span></div>
+            <div class="time-row"><strong>13:45</strong><span>出发去 Renaissance Nusa Dua。想更松就 13:30 上车。</span></div>
+          </div>
+          <div class="walk-route">
+            <div class="walk-title">具体步行导航：约 25-35 分钟纯步行，不含吃饭购物</div>
+            <ol class="walk-steps">
+              <li><em>1</em><span><b>Sisterfields</b> 下车吃轻 brunch，或者只喝一杯咖啡。</span></li>
+              <li><em>2</em><span>步行去 <b>Revolver Espresso</b>。它在巷子里，适合补一杯好咖啡和拍照。</span></li>
+              <li><em>3</em><span>继续走到 <b>Kim Soo</b>，重点看香氛、家居、小摆件、适合伴手礼。</span></li>
+              <li><em>4</em><span>最后去 <b>Bali Boat Shed</b> 看度假衣服；逛完在附近上车去 Renaissance Nusa Dua。</span></li>
+            </ol>
+            <div class="links">
+              <a class="link-btn primary" href="https://www.google.com/maps/dir/?api=1&origin=Sisterfields%20Bali%20Seminyak&destination=Bali%20Boat%20Shed%20Seminyak&waypoints=Revolver%20Espresso%20Seminyak%7CKim%20Soo%20Bali%20Seminyak&travelmode=walking" target="_blank" rel="noreferrer">打开整条步行路线</a>
+              <a class="link-btn" href="https://www.google.com/maps/dir/?api=1&origin=Taman%20Estate%20Jl.%20Mertasari%20Kerobokan%20Bali&destination=Sisterfields%20Bali%20Seminyak&travelmode=driving" target="_blank" rel="noreferrer">Taman Estate 去起点</a>
+              <a class="link-btn" href="https://www.google.com/maps/dir/?api=1&origin=Sea%20Circus%20Bali&destination=Bali%20Boat%20Shed%20Seminyak&waypoints=Revolver%20Espresso%20Seminyak%7CKim%20Soo%20Bali%20Seminyak&travelmode=walking" target="_blank" rel="noreferrer">Sea Circus 彩色版</a>
+            </div>
+            <div class="route-note">BIASA 不放进这条步行线里。它更适合作为去 Nusa Dua 前的顺路车停点，或者下次单独逛。</div>
+          </div>
           <div class="shop-list">
             <div class="shop">
               <b>Sisterfields</b>
@@ -834,13 +964,23 @@
               <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Revolver%20Espresso%20Seminyak" target="_blank" rel="noreferrer">地图</a></div>
             </div>
             <div class="shop">
+              <b>Sea Circus</b>
+              <span>彩色外墙、轻松 cafe 菜单，适合替代 Sisterfields。想拍照更明显就选它；想稳吃 brunch 就选 Sisterfields。</span>
+              <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Sea%20Circus%20Bali%20Seminyak" target="_blank" rel="noreferrer">地图</a></div>
+            </div>
+            <div class="shop">
               <b>Kim Soo</b>
               <span>家居、香氛、小摆件、咖啡空间，审美比普通旅游纪念品店好，适合伴手礼。</span>
               <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Kim%20Soo%20Bali%20Seminyak" target="_blank" rel="noreferrer">地图</a></div>
             </div>
             <div class="shop">
+              <b>Seminyak Village</b>
+              <span>商场型停靠点，适合上厕所、吹空调、等司机，也适合作为去 Nusa Dua 前的集合点。</span>
+              <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Seminyak%20Village%20Bali" target="_blank" rel="noreferrer">地图</a></div>
+            </div>
+            <div class="shop">
               <b>Bali Boat Shed / BIASA</b>
-              <span>Bali Boat Shed 更彩色度假风；BIASA 更成熟有质感。二选一就好，不要逛到太累。</span>
+              <span>Bali Boat Shed 更彩色度假风，适合放进步行路线；BIASA 更成熟有质感，但位置更适合打车顺路停，不建议硬走过去。</span>
               <div class="links">
                 <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Bali%20Boat%20Shed%20Seminyak" target="_blank" rel="noreferrer">Bali Boat Shed</a>
                 <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=BIASA%20Seminyak" target="_blank" rel="noreferrer">BIASA</a>
@@ -865,7 +1005,10 @@
             <div class="shop">
               <b>11号：Bali Collection</b>
               <span>Nusa Dua 内部商场型轻逛，适合退房日午餐、吹空调、买少量伴手礼。</span>
-              <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Bali%20Collection%20Nusa%20Dua" target="_blank" rel="noreferrer">地图</a></div>
+              <div class="links">
+                <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Bali%20Collection%20Nusa%20Dua" target="_blank" rel="noreferrer">地图</a>
+                <a class="link-btn" href="https://www.google.com/maps/dir/?api=1&origin=Renaissance%20Bali%20Nusa%20Dua%20Resort&destination=Bali%20Collection%20Nusa%20Dua&travelmode=driving" target="_blank" rel="noreferrer">酒店出发导航</a>
+              </div>
             </div>
             <div class="shop">
               <b>伴手礼清单</b>
