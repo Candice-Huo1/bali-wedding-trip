@@ -451,6 +451,59 @@
       gap: 18px;
     }
 
+    .route-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .route-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+      box-shadow: 0 8px 24px rgba(40, 44, 36, 0.06);
+    }
+
+    .route-card h3 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .route-card p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .shop-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .shop {
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .shop:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .shop b {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 16px;
+    }
+
+    .shop span {
+      display: block;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
     .info-card {
       background: var(--white);
       border: 1px solid var(--line);
@@ -530,6 +583,7 @@
       .overview,
       .day,
       .feature-grid,
+      .route-cards,
       .info-grid {
         display: grid;
         grid-template-columns: 1fr;
@@ -714,7 +768,7 @@
               <div class="slot"><div class="time">08:30-09:15</div><div class="activity"><b>住处早餐</b><span>早餐已经包含，不需要另外安排 brunch。</span></div></div>
               <div class="slot"><div class="time">09:30-10:30</div><div class="activity"><b>上门 gentle yoga</b><span>推荐约私教到 villa，做拉伸、呼吸、初级流瑜伽。做完直接洗澡退房。</span></div></div>
               <div class="slot"><div class="time">11:30-12:00</div><div class="activity"><b>退房</b><span>若可 late check-out 更舒服；行李放车上。</span></div></div>
-              <div class="slot"><div class="time">12:00-13:30</div><div class="activity"><b>Seminyak / Petitenget 午餐与轻逛</b><span>买度假裙、香薰、饰品，不做长时间暴走。</span></div></div>
+              <div class="slot"><div class="time">12:00-13:30</div><div class="activity"><b>Seminyak / Petitenget 午餐与轻逛</b><span>推荐 Sisterfields 或 Revolver 吃 brunch / 咖啡，再去 Kim Soo、Bali Boat Shed 或 BIASA 买香氛、家居小物、度假衣服。</span></div></div>
               <div class="slot"><div class="time">13:30-15:00</div><div class="activity"><b>前往 Renaissance Nusa Dua</b><span>入住后休息、泳池、熟悉酒店。</span></div></div>
               <div class="slot"><div class="time">17:00 后</div><div class="activity"><b>颂钵 / 冥想 / spa 备选</b><span>提前问酒店 activity schedule；若当天没有，顺延到11号上午。</span></div></div>
             </div>
@@ -751,8 +805,71 @@
               <div class="slot"><div class="time">09:00-10:00</div><div class="activity"><b>酒店早餐</b><span>婚礼后一天慢一点醒。</span></div></div>
               <div class="slot"><div class="time">10:00-11:00</div><div class="activity"><b>补颂钵 / spa / 冥想</b><span>如果9号没约上，这天上午最合适。</span></div></div>
               <div class="slot"><div class="time">11:30-12:00</div><div class="activity"><b>退房</b><span>行李寄存在酒店或直接带上车。</span></div></div>
-              <div class="slot"><div class="time">12:00-14:00</div><div class="activity"><b>Bali Collection 午餐与轻逛</b><span>Nusa Dua 内部轻购物，退房日更稳。</span></div></div>
+              <div class="slot"><div class="time">12:00-14:00</div><div class="activity"><b>Bali Collection 午餐与轻逛</b><span>Nusa Dua 内部轻购物，适合买一点咖啡、香皂、精油、椰子零食等伴手礼，退房日更稳。</span></div></div>
               <div class="slot"><div class="time">按航班</div><div class="activity"><b>前往机场或下一站</b><span>如果航班晚，再考虑 Seminyak 购物；否则别跨区。</span></div></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>逛街路线</h2>
+        <p class="section-note">按你们住宿和换酒店路线筛过，优先轻松、顺路、好吃好买。</p>
+      </div>
+      <div class="route-cards">
+        <article class="route-card">
+          <h3>9号中午：Seminyak / Petitenget</h3>
+          <p>最推荐路线。上门瑜伽和退房后，吃一顿轻 brunch，再逛2-3家店，13:30左右去 Nusa Dua。</p>
+          <div class="shop-list">
+            <div class="shop">
+              <b>Sisterfields</b>
+              <span>澳式 brunch，适合鸡蛋、牛油果吐司、咖啡。你们有酒店早餐，把它当轻午餐更合适。</span>
+              <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Sisterfields%20Bali%20Seminyak" target="_blank" rel="noreferrer">地图</a></div>
+            </div>
+            <div class="shop">
+              <b>Revolver Espresso</b>
+              <span>咖啡更强，适合想要一杯好咖啡和一点“小红书感”的巷子氛围。</span>
+              <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Revolver%20Espresso%20Seminyak" target="_blank" rel="noreferrer">地图</a></div>
+            </div>
+            <div class="shop">
+              <b>Kim Soo</b>
+              <span>家居、香氛、小摆件、咖啡空间，审美比普通旅游纪念品店好，适合伴手礼。</span>
+              <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Kim%20Soo%20Bali%20Seminyak" target="_blank" rel="noreferrer">地图</a></div>
+            </div>
+            <div class="shop">
+              <b>Bali Boat Shed / BIASA</b>
+              <span>Bali Boat Shed 更彩色度假风；BIASA 更成熟有质感。二选一就好，不要逛到太累。</span>
+              <div class="links">
+                <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Bali%20Boat%20Shed%20Seminyak" target="_blank" rel="noreferrer">Bali Boat Shed</a>
+                <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=BIASA%20Seminyak" target="_blank" rel="noreferrer">BIASA</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="route-card">
+          <h3>备选与收尾</h3>
+          <p>Canggu 更热门但堵车不稳定；11号退房日建议留在 Nusa Dua，舒服收尾。</p>
+          <div class="shop-list">
+            <div class="shop">
+              <b>Canggu / Berawa 备选</b>
+              <span>如果特别想要网红 brunch 氛围，可选 Milk & Madu、Bungalow Living、Love Anchor、The Shady Shack。但9号换酒店，不主推。</span>
+              <div class="links">
+                <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Milk%20%26%20Madu%20Berawa" target="_blank" rel="noreferrer">Milk & Madu</a>
+                <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Bungalow%20Living%20Bali%20Canggu" target="_blank" rel="noreferrer">Bungalow Living</a>
+                <a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Love%20Anchor%20Canggu" target="_blank" rel="noreferrer">Love Anchor</a>
+              </div>
+            </div>
+            <div class="shop">
+              <b>11号：Bali Collection</b>
+              <span>Nusa Dua 内部商场型轻逛，适合退房日午餐、吹空调、买少量伴手礼。</span>
+              <div class="links"><a class="link-btn" href="https://www.google.com/maps/search/?api=1&query=Bali%20Collection%20Nusa%20Dua" target="_blank" rel="noreferrer">地图</a></div>
+            </div>
+            <div class="shop">
+              <b>伴手礼清单</b>
+              <span>咖啡豆或挂耳、Bali soap、精油/香氛、椰子零食、sambal 辣酱、spa 小物。机场前别买太多液体。</span>
             </div>
           </div>
         </article>
